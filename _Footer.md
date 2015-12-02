@@ -1,1 +1,2 @@
-[Work Smart]
+[Work Smart]  程式學習的有技巧，而不是重複的拼裝
+[Study Smart] 有數不完的事情，要學習建表格，一空閒就去想下一件事
